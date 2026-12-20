@@ -1,0 +1,1 @@
+As a transport manager staff, I want to Assign daily trips to drivers and buses, so that I can coordinate scheduled bus services.

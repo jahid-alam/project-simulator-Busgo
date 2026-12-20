@@ -1,0 +1,1 @@
+Allows passengers to check the fare for their selected journey to know the transportation cost before travelling.

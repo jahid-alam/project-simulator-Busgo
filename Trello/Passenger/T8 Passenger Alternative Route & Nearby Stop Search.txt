@@ -1,0 +1,1 @@
+Allows passengers to find alternative routes and nearby bus stops to choose convenient travel options.

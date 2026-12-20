@@ -1,0 +1,5 @@
+As a/an Bus Driver
+
+I want to View the salary records linked to my completed trips.
+
+So that I can review the payment information for my work.

@@ -1,0 +1,1 @@
+As a transport manager staff, I want to review vehicle maintenance requests and reported safety issues so that I can arrange inspections, repairs, and appropriate follow-up.

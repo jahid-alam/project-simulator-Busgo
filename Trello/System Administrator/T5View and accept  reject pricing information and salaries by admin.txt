@@ -1,0 +1,1 @@
+As a system administrator i want to view and accept / reject pricing information and salaries so that i can  support correct recording of pricing and staff pay decisions.

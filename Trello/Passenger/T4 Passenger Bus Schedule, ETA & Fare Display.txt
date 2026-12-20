@@ -1,0 +1,2 @@
+Allows passengers to view bus schedules, estimated arrival times (ETA), and fare details to plan their journeys.
+
